@@ -1,0 +1,84 @@
+.works-section {
+  min-height: 100vh;
+  background-color: var(--bg-dark);
+  padding-top: 90px;
+  padding-bottom: 4rem;
+}
+
+.works-container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 2.5rem;
+  position: relative;
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+  margin-top: 2rem;
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.work-card-image {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background-color: var(--bg-light);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.work-card:hover .work-card-image {
+  transform: translateY(-4px);
+}
+
+.work-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 26, 14, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.work-card:hover .work-card-overlay {
+  background: rgba(26, 26, 14, 0.55);
+}
+
+.work-view-text {
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: var(--bg-light);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  text-transform: uppercase;
+}
+
+.work-card:hover .work-view-text {
+  opacity: 1;
+}
+
+.work-card-label {
+  font-family: var(--font-handwrite);
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  color: var(--text-dark);
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+.works-arrow {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: flex-end;
+}

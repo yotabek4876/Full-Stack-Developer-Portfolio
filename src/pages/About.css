@@ -1,0 +1,67 @@
+.about-section {
+  min-height: 100vh;
+  background-color: var(--bg-light);
+  padding-top: 90px;
+  padding-bottom: 4rem;
+}
+
+.about-container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 2.5rem;
+  position: relative;
+}
+
+.about-text {
+  font-family: var(--font-handwrite);
+  font-size: 1.45rem;
+  font-style: italic;
+  line-height: 1.7;
+  color: var(--text-dark);
+  margin: 1.5rem 0 2.5rem 0;
+  max-width: 700px;
+}
+
+.skills-title {
+  margin-top: 0.5rem;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+  padding: 0 0.5rem;
+}
+
+.skills-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.skills-right {
+  text-align: right;
+}
+
+.skill-category {
+  font-family: var(--font-handwrite);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--text-dark);
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.skill-item {
+  font-family: var(--font-handwrite);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.about-arrow {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: flex-start;
+}

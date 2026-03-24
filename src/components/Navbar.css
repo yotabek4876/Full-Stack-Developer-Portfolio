@@ -1,0 +1,201 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: var(--bg-dark);
+  border-bottom: 1px solid rgba(26, 26, 14, 0.15);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+/* ── Desktop nav qismlari ── */
+.nav-left {
+  flex: 1;
+  padding-top: 1rem;
+}
+
+.nav-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+}
+
+.nav-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  padding-top: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+/* Asosiy nav tugmalar */
+.nav-link {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  letter-spacing: 3px;
+  color: var(--text-dark);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  padding-bottom: 3px;
+  text-transform: uppercase;
+  transition: border-color 0.25s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  border-bottom: 2px solid var(--text-dark);
+}
+
+/* "About meey" kichik yozuv */
+.nav-about-sub {
+  font-family: var(--font-handwrite);
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--text-dark);
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-top: 2px;
+  opacity: 0.85;
+  padding: 0;
+  transition: opacity 0.2s;
+}
+
+.nav-about-sub:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Ikonalar */
+.nav-icons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.nav-icon {
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.nav-icon:hover {
+  transform: scale(1.15);
+}
+
+/* ── Hamburger — faqat mobileda ko'rinadi ── */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 1rem 0;
+  align-self: center;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--text-dark);
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  transform-origin: center;
+}
+
+/* X animatsiyasi */
+.hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ── Mobile dropdown menu ── */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0 2rem;
+  background-color: var(--bg-dark);
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.35s ease, padding 0.3s ease;
+}
+
+.mobile-menu.show {
+  max-height: 400px;
+  padding: 0.8rem 2rem 1.2rem;
+}
+
+.mobile-link {
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  color: var(--text-dark);
+  background: none;
+  border: none;
+  border-bottom: 1px solid rgba(26, 26, 14, 0.15);
+  cursor: pointer;
+  padding: 0.7rem 0;
+  width: 100%;
+  text-align: left;
+  text-transform: uppercase;
+  transition: opacity 0.2s;
+}
+
+.mobile-link:hover,
+.mobile-link.active {
+  opacity: 0.6;
+}
+
+.mobile-icons {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+/* ── Responsive breakpoint ── */
+@media (max-width: 768px) {
+  .nav-center,
+  .nav-right {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+
+  .navbar-inner {
+    padding: 0 1.2rem;
+  }
+
+  .nav-left {
+    padding-top: 0.9rem;
+  }
+}
